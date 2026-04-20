@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**MayurPandhare/MayurPandhare** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Java & Angular developer who’s deeply passionate—and slightly obsessed—with building real-world applications.
 
-Here are some ideas to get you started:
+I don’t just learn tech, I build with it. If I imagine a project, I’ll turn it into something functional and meaningful.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main stack includes Java, Spring Boot, Angular, and MySQL. I enjoy creating full-stack apps like contact managers, IoT systems, and portfolio platforms.
+
+I’m constantly improving my skills, exploring new technologies, and pushing myself to build better, scalable solutions.
+
+Fun facts:
+
+* I enjoy building more than just learning
+* Interested in IoT, software, and tech exploration
+* Always working on something new 🚀
